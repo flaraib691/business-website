@@ -398,7 +398,14 @@ button {
 }
 
 .hero-image::before {
-    content: none;
+    content: "";
+    position: absolute;
+    top: -18px;
+    right: -18px;
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--gold);
+    z-index: 0;
 }
 
 .hero-image > img {
