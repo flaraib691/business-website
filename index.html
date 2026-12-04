@@ -1,9 +1,19 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Crestiva Studio is a creative digital agency specializing in brand identity, web development and digital strategy.">
+
+    <meta name="keywords" content="Creative Agency, Web Development, Brand Identity, Digital Design">
+
+    <meta name="author" content="Crestiva Studio">
+
+    <meta name="theme-color" content="#101b24">
+
     <title>Crestiva Studio | Creative Digital Agency</title>
 
     <link rel="stylesheet" href="style.css">
@@ -11,45 +21,67 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
-        rel="stylesheet">
 
-    <!-- Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 
 </head>
 
 <body>
 
-    <!-- Navbar Section -->
-    <header class="header">
-        <nav class="navbar container">
-            <a href="#" class="logo">
+    <!-- NAVBAR -->
+    <header class="header" id="header">
+
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="#home" class="logo" aria-label="Crestiva Studio Home">
                 CRESTIVA<span>STUDIO</span>
             </a>
 
-            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navLinks"
+                type="button">
                 ☰
             </button>
 
             <ul class="nav-links" id="navLinks">
+
                 <li><a href="#home">HOME</a></li>
                 <li><a href="#about">ABOUT</a></li>
                 <li><a href="#services">SERVICES</a></li>
                 <li><a href="#work">WORK</a></li>
                 <li><a href="#contact">CONTACT</a></li>
+
             </ul>
 
-            <a href="#contact" class="nav-btn">LET'S TALK <span></span></a>
+            <a href="#contact" class="nav-btn">
+                LET'S TALK <span>↗</span>
+            </a>
+
         </nav>
+
     </header>
 
+
     <!-- HERO SECTION -->
+    <main>
+
     <section class="hero" id="home">
+
         <div class="container hero-content">
+
             <div class="hero-text">
-                <p class="eyebrow">CREATIVE DIGITAL STUDIO</p>
+
+                <p class="eyebrow">
+                    <span class="label-dot"></span>
+                    CREATIVE DIGITAL STUDIO
+                </p>
 
                 <h1>
                     CREATIVE IDEAS.<br>
@@ -62,47 +94,85 @@
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="#work" class="btn btn-primary">Explore Our Work</a>
-                    <a href="#about" class="btn btn-outline">Discover Our Studio</a>
+
+                    <a href="#work" class="btn btn-primary">
+                        Explore Our Work <span>↗</span>
+                    </a>
+
+                    <a href="#about" class="btn btn-outline">
+                        Discover Our Studio
+                    </a>
+
                 </div>
 
                 <div class="hero-note">
+
                     <span class="note-line"></span>
-                    <p>Designing brands with purpose and personality</p>
+
+                    <p>
+                        Designing brands with purpose and personality
+                    </p>
+
                 </div>
+
             </div>
 
+
             <div class="hero-image">
-                <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85"
-                    alt="Modern creative studio workspace">
+
+                <img
+                    src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85"
+                    alt="Modern creative studio workspace"
+                    fetchpriority="high">
 
                 <div class="image-label">
+
                     <span class="label-dot"></span>
+
                     <div>
                         <strong>Thoughtful Design</strong>
                         <small>Made With Intention</small>
                     </div>
+
                 </div>
+
             </div>
+
         </div>
+
     </section>
+
 
     <!-- ABOUT SECTION -->
     <section class="about section-padding" id="about">
+
         <div class="container about-grid">
+
             <div class="about-image">
-                <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=85"
-                    alt="Creative team working in a bright office">
+
+                <img
+                    src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=85"
+                    alt="Creative team working in a bright office"
+                    loading="lazy">
 
                 <div class="about-image-caption">
+
                     <span>01 / Our Studio</span>
+
                     <p>Where Ideas Become Experience.</p>
+
                 </div>
+
             </div>
 
+
             <div class="about-text">
+
                 <p class="eyebrow">A Little About Us</p>
-                <h2>We Create with <span>purpose.</span></h2>
+
+                <h2>
+                    We Create with <span>purpose.</span>
+                </h2>
 
                 <p>
                     Creative studio is a creative digital studio focused on helping
@@ -115,193 +185,362 @@
                     to life with clarity, creativity and attention to detail.
                 </p>
 
-                <a href="#services" class="text-link">What we do</a>
+                <a href="#services" class="text-link">
+                    What we do <span>↗</span>
+                </a>
+
             </div>
+
         </div>
+
     </section>
+
 
     <!-- SERVICES SECTION -->
     <section class="service section-padding" id="services">
+
         <div class="container">
+
             <div class="section-heading">
+
                 <div>
+
                     <p class="eyebrow">WHAT WE DO</p>
-                    <h2>Creative Service<br><span>thoughtfully delivered.</span></h2>
+
+                    <h2>
+                        Creative Service<br>
+                        <span>thoughtfully delivered.</span>
+                    </h2>
+
                 </div>
 
                 <p class="section-intro">
                     We combine strategy and creativity to build brands
-                    that look good, feel right and work beautifuly.
+                    that look good, feel right and work beautifully.
                 </p>
+
             </div>
+
 
             <div class="service-grid">
 
-                <div class="service-card">
+                <!-- SERVICE 1 -->
+                <article class="service-card">
+
                     <span class="service-number">01</span>
-                    <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush" aria-hidden="true"></i>
+                    </div>
+
                     <h3>Brand Identity</h3>
+
                     <p>
                         Building distinctive brand identities that communicate
                         your story and make your business memorable.
                     </p>
-                    <a href="#contact" class="service-link">Explore Services</a>
-                </div>
 
-                <div class="service-card">
+                    <a href="#contact" class="service-link">
+                        Explore Services <span>↗</span>
+                    </a>
+
+                </article>
+
+
+                <!-- SERVICE 2 -->
+                <article class="service-card">
+
                     <span class="service-number">02</span>
-                    <div class="service-icon"><i class="fas fa-laptop"></i></div>
+
+                    <div class="service-icon">
+                        <i class="fas fa-laptop" aria-hidden="true"></i>
+                    </div>
+
                     <h3>Full Stack Development</h3>
+
                     <p>
                         Custom Websites, Responsive Design, Frontend and Backend
                         that perform seamlessly on every device.
                     </p>
-                    <a href="#contact" class="service-link">Explore Services</a>
-                </div>
 
-                <div class="service-card">
+                    <a href="#contact" class="service-link">
+                        Explore Services <span>↗</span>
+                    </a>
+
+                </article>
+
+
+                <!-- SERVICE 3 -->
+                <article class="service-card">
+
                     <span class="service-number">03</span>
-                    <div class="service-icon"><i class="fas fa-lightbulb"></i></div>
+
+                    <div class="service-icon">
+                        <i class="fas fa-lightbulb" aria-hidden="true"></i>
+                    </div>
+
                     <h3>Digital Strategy</h3>
+
                     <p>
                         Helping brands find their direction with thoughtful
                         planning, creative ideas, and clear communication.
                     </p>
-                    <a href="#contact" class="service-link">Explore service ↗</a>
-                </div>
+
+                    <a href="#contact" class="service-link">
+                        Explore Services <span>↗</span>
+                    </a>
+
+                </article>
 
             </div>
+
         </div>
+
     </section>
+
 
     <!-- PORTFOLIO SECTION -->
     <section class="portfolio section-padding" id="work">
+
         <div class="container">
+
             <div class="section-heading">
+
                 <div>
+
                     <p class="eyebrow">SELECTED PROJECTS</p>
-                    <h2>Work that speaks<br><span>for itself.</span></h2>
+
+                    <h2>
+                        Work that speaks<br>
+                        <span>for itself.</span>
+                    </h2>
+
                 </div>
-                <a href="#contact" class="text-link">Start a Project</a>
+
+                <a href="#contact" class="text-link">
+                    Start a Project <span>↗</span>
+                </a>
+
             </div>
+
 
             <div class="portfolio-grid">
 
-                <!-- Project 1 -->
-                <div class="project project-large">
+                <!-- PROJECT 1 -->
+                <article class="project project-large">
+
                     <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1200&q=85"
-                            alt="Luxury skincare product branding and packaging">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1200&q=85"
+                            alt="Luxury skincare product branding and packaging"
+                            loading="lazy">
+
                     </div>
 
                     <div class="project-info">
+
                         <div>
                             <h3>Aurelle Beauty</h3>
                             <p>Luxury Skincare · Brand Identity</p>
                         </div>
-                        <span class="project-arrow">↗</span>
-                    </div>
-                </div>
 
-                <!-- Project 2 -->
-                <div class="project">
+                        <span class="project-arrow" aria-hidden="true">↗</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 2 -->
+                <article class="project">
+
                     <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85"
-                            alt="Modern fashion editorial and e-commerce concept">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85"
+                            alt="Modern fashion editorial and e-commerce concept"
+                            loading="lazy">
+
                     </div>
 
                     <div class="project-info">
+
                         <div>
                             <h3>Maison Mode</h3>
                             <p>Fashion E-Commerce · Full Stack Development</p>
                         </div>
-                        <span class="project-arrow">↗</span>
-                    </div>
-                </div>
 
-                <!-- Project 3 -->
-                <div class="project">
+                        <span class="project-arrow" aria-hidden="true">↗</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 3 -->
+                <article class="project">
+
                     <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=85"
-                            alt="Premium coffee shop interior and brand concept">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=85"
+                            alt="Premium coffee shop interior and brand concept"
+                            loading="lazy">
+
                     </div>
 
                     <div class="project-info">
+
                         <div>
                             <h3>Bloom & Brew</h3>
                             <p>Cafe Branding · Creative Direction</p>
                         </div>
-                        <span class="project-arrow">↗</span>
+
+                        <span class="project-arrow" aria-hidden="true">↗</span>
+
                     </div>
-                </div>
+
+                </article>
 
             </div>
+
         </div>
+
     </section>
+
 
     <!-- CONTACT SECTION -->
     <section class="contact section-padding" id="contact">
+
         <div class="container contact-grid">
+
             <div class="contact-text">
+
                 <p class="eyebrow">LET'S CREATE SOMETHING</p>
-                <h2>Have a good<br><span>idea?</span></h2>
+
+                <h2>
+                    Have a good<br>
+                    <span>idea?</span>
+                </h2>
+
                 <p>
                     Tell us about your project. We'd love to hear what
                     you're building and how we can help.
                 </p>
 
                 <div class="contact-details">
+
                     <span>GET IN TOUCH</span>
+
                     <a href="mailto:sheikhhlaraibfatima@gmail.com">
                         sheikhhlaraibfatima@gmail.com
                     </a>
+
                 </div>
+
             </div>
 
+
             <form class="contact-form" id="contactForm">
+
                 <div class="form-row">
+
                     <div class="form-group">
+
                         <label for="name">Your Name</label>
-                        <input type="text" id="name" placeholder="Full name" required>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Full name"
+                            autocomplete="name"
+                            required>
+
                     </div>
+
 
                     <div class="form-group">
+
                         <label for="email">Email Address</label>
-                        <input type="email" id="email" placeholder="Your email" required>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Your email"
+                            autocomplete="email"
+                            required>
+
                     </div>
+
                 </div>
 
+
                 <div class="form-group">
+
                     <label for="subject">What do you need?</label>
-                    <select id="subject" required>
+
+                    <select id="subject" name="subject" required>
+
                         <option value="">Choose a service</option>
-                        <option>Brand Identity</option>
-                        <option>Web Design</option>
-                        <option>Digital Strategy</option>
-                        <option>Other</option>
+                        <option value="Brand Identity">Brand Identity</option>
+                        <option value="Web Design">Web Design</option>
+                        <option value="Digital Strategy">Digital Strategy</option>
+                        <option value="Other">Other</option>
+
                     </select>
+
                 </div>
 
+
                 <div class="form-group">
+
                     <label for="message">Tell us about your project</label>
-                    <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message..."
+                        required></textarea>
+
                 </div>
+
 
                 <button type="submit" class="btn btn-primary form-btn">
+
                     Send Message <span>↗</span>
+
                 </button>
 
-                <p class="form-message" id="formMessage"></p>
+                <p
+                    class="form-message"
+                    id="formMessage"
+                    role="status"
+                    aria-live="polite">
+                </p>
+
             </form>
+
         </div>
+
     </section>
 
-    <!-- PROFESSIONAL FOOTER -->
+    </main>
+
+
+    <!-- FOOTER -->
     <footer class="footer">
+
         <div class="container">
+
             <div class="footer-main">
+
                 <div class="footer-brand">
-                    <a href="#" class="logo footer-logo">
+
+                    <a href="#home" class="logo footer-logo">
                         CRESTIVA <span>STUDIO</span>
                     </a>
 
@@ -313,77 +552,132 @@
                     <a href="mailto:sheikhhlaraibfatima@gmail.com" class="footer-email">
                         sheikhhlaraibfatima@gmail.com ↗
                     </a>
+
                 </div>
 
+
                 <div class="footer-column">
+
                     <h4>EXPLORE</h4>
+
                     <a href="#home">Home</a>
                     <a href="#about">About Us</a>
                     <a href="#services">Services</a>
                     <a href="#work">Our Work</a>
+
                 </div>
+
 
                 <div class="footer-column">
+
                     <h4>LET'S CONNECT</h4>
+
                     <a href="#contact">Contact</a>
-                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
-                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Instagram ↗
+                    </a>
+
+                    <a href="https://www.linkedin.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn ↗
+                    </a>
+
                 </div>
+
 
                 <div class="footer-cta">
+
                     <span>HAVE A PROJECT IN MIND?</span>
-                    <a href="#contact">Let's make it happen <span>↗</span></a>
+
+                    <a href="#contact">
+                        Let's make it happen <span>↗</span>
+                    </a>
+
                 </div>
+
             </div>
+
 
             <div class="footer-bottom">
+
                 <p>© 2026 Crestiva Studio. All rights reserved.</p>
+
                 <p>Designed with care & creativity.</p>
-                <a href="#home" class="back-to-top">Back to top ↑</a>
+
+                <a href="#home" class="back-to-top">
+                    Back to top ↑
+                </a>
+
             </div>
+
         </div>
+
     </footer>
 
-    <!-- Contact form message (demo only) -->
+
+    <!-- CONTACT FORM DEMO -->
     <script>
+
         const contactForm = document.getElementById("contactForm");
         const formMessage = document.getElementById("formMessage");
 
         contactForm.addEventListener("submit", function (event) {
+
             event.preventDefault();
 
             formMessage.textContent = "Message sent successfully!";
-            contactForm.reset();
-        });
-    </script>
 
-    <script>
+            contactForm.reset();
+
+        });
+
+
+        // MOBILE NAVIGATION
+
         const menuToggle = document.getElementById("menuToggle");
         const navLinks = document.getElementById("navLinks");
 
         menuToggle.addEventListener("click", function () {
+
             navLinks.classList.toggle("active");
 
             const isOpen = navLinks.classList.contains("active");
 
             menuToggle.innerHTML = isOpen ? "✕" : "☰";
+
             menuToggle.setAttribute("aria-expanded", isOpen);
+
             menuToggle.setAttribute(
                 "aria-label",
                 isOpen ? "Close navigation menu" : "Open navigation menu"
             );
+
         });
 
-        // Close menu after clicking a navigation link
+
+        // CLOSE MENU AFTER NAVIGATION
+
         document.querySelectorAll(".nav-links a").forEach(function (link) {
+
             link.addEventListener("click", function () {
+
                 navLinks.classList.remove("active");
+
                 menuToggle.innerHTML = "☰";
+
                 menuToggle.setAttribute("aria-expanded", "false");
+
+                menuToggle.setAttribute("aria-label", "Open navigation menu");
+
             });
+
         });
+
     </script>
 
 </body>
-
 </html>
