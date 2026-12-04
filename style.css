@@ -102,9 +102,7 @@ button {
     background: var(--gold);
 }
 
-.hero-text .eyebrow::before {
-    display: none;
-}
+
 
 /* =========================================
    ANIMATIONS
