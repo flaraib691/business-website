@@ -267,7 +267,7 @@ button {
 }
 
 .hero::before {
-    content: "";
+    content: none;
     position: absolute;
     width: 400px;
     height: 400px;
